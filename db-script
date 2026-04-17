@@ -1,0 +1,10 @@
+CREATE TABLE my_chat_history (
+    id BIGSERIAL PRIMARY KEY,
+    conversation_id VARCHAR(255) NOT NULL,
+    role VARCHAR(50),
+    content TEXT,
+    created_at TIMESTAMP
+);
+
+SELECT * FROM public.my_chat_history
+DELETE FROM my_chat_history;
